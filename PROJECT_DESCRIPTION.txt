@@ -1,0 +1,91 @@
+Playwright API Portfolio Starter
+
+Project purpose
+This project is a public Playwright + TypeScript API automation framework created for portfolio use.
+It is designed to show practical test automation skills without exposing any confidential company code, private endpoints, or internal authentication flows.
+
+Why this project was created
+The original automation work in the private repository uses production-style patterns such as reusable API clients, fixture-based setup, environment-driven configuration, reporting, and CI execution.
+This public starter is a sanitized version of those ideas so it can be shared on GitHub safely.
+
+What public API is used
+This project uses the Restful Booker public API.
+Base URL: https://restful-booker.herokuapp.com
+
+What this API does
+Restful Booker is a public sample API made for learning and practicing API automation.
+It simulates a hotel booking system.
+With this API, you can:
+- check service health using the ping endpoint
+- create a booking record
+- get a booking by id
+- update an existing booking
+- delete a booking
+- generate an auth token for protected actions
+
+Main endpoints used in this project
+- GET /ping
+  Used as a smoke check to confirm that the API is reachable.
+
+- POST /auth
+  Used to create a token with username and password.
+  That token is then used for update and delete operations.
+
+- POST /booking
+  Used to create a new booking with sample payload data.
+
+- GET /booking/{id}
+  Used to fetch and verify the booking that was created.
+
+- PUT /booking/{id}
+  Used to update an existing booking.
+
+- DELETE /booking/{id}
+  Used to remove an existing booking.
+
+What this project demonstrates
+- Playwright for API automation, not only UI automation
+- TypeScript-based framework structure
+- reusable API client design
+- service layer abstraction for endpoint operations
+- fixture-based setup for test composition
+- environment variable configuration
+- smoke, regression, and negative test tagging
+- JSON schema validation for API contract checking
+- GitHub Actions workflow for CI execution
+
+Current test coverage in this project
+1. Health check test
+   Verifies that the public API is up and responding.
+
+2. Booking lifecycle test
+   Creates a booking, fetches it, updates it, and deletes it.
+   This demonstrates a full CRUD flow.
+
+3. Negative tests
+   Covers failure scenarios such as:
+   - invalid token for update
+   - non-existing booking id
+   - bad credentials during token generation
+
+Why this project is good for a portfolio
+This project shows more than simple test scripts.
+It shows framework thinking:
+- separation of concerns
+- reusable utilities
+- maintainable test structure
+- contract validation
+- CI readiness
+- practical API test design
+
+Important note
+The sample names and payload values in this project are dummy test data only.
+They are not taken from real business systems.
+
+Suggested usage for this file
+You can reuse this description for:
+- GitHub repository description
+- interview preparation notes
+- LinkedIn project summary
+- CV project summary
+- portfolio documentation

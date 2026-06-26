@@ -1,0 +1,36 @@
+{
+    "name": "playwright-api-portfolio-starter",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Public Playwright API automation starter for portfolio use",
+    "scripts": {
+        "test": "playwright test",
+        "test:headed": "playwright test --headed",
+        "test:debug": "playwright test --debug",
+        "test:smoke": "playwright test --grep @smoke",
+        "test:crud": "playwright test tests/api/booking.spec.ts --grep @regression",
+        "test:negative": "playwright test tests/api/booking-negative.spec.ts --grep @negative",
+        "test:regression": "playwright test --grep @regression",
+        "test:report": "playwright show-report",
+        "lint": "eslint .",
+        "lint:fix": "eslint . --fix",
+        "format": "prettier --write ."
+    },
+    "devDependencies": {
+        "@eslint/js": "^9.39.0",
+        "@playwright/test": "^1.59.1",
+        "@types/node": "^24.9.1",
+        "@typescript-eslint/eslint-plugin": "^8.46.2",
+        "@typescript-eslint/parser": "^8.46.2",
+        "eslint": "^9.39.0",
+        "eslint-config-prettier": "^10.1.8",
+        "eslint-plugin-playwright": "^2.3.0",
+        "prettier": "^3.6.2",
+        "typescript": "^5.9.3",
+        "typescript-eslint": "^8.46.2"
+    },
+    "dependencies": {
+        "dotenv": "^17.2.3",
+        "zod": "^4.1.11"
+    }
+}
